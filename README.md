@@ -1,8 +1,6 @@
-- 👋 Hi, I’m @Underscorer-tech
-- 👀 I’m interested in JS , HTML AND THREE.JS
-- 🌱 I’m currently learning JS and  THREE.JS.  
-- 💞️ I’m looking to collaborate on MAKING WEBSITES.
-- 📫 YOU CAN REACH ME ON adityaveerkatoch@gmail.com
+- 👋 Hi, I’m @Underscorer
+- JAVASCRIPT , CSS AND HTML learner
+- Med Student but still trying to hold on some things i cant get enough of
 
 <!---
 Underscorer-tech/Underscorer-tech is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
